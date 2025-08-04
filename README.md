@@ -1,6 +1,3 @@
-# kama-webserver
-【代码随想录知识星球】项目分享-webserver
-
 ## 项目介绍
 
 本项目是一个高性能的WEB服务器，使用C++实现，项目底层采用了muduo库核心的设计思想，多线程多Reactor的网络模型，并且在这基础上增加了内存池，高效的双缓冲异步日志系统，以及LFU的缓存。
@@ -44,8 +41,8 @@ sudo apt-get install -y wget cmake build-essential unzip git
 ## 编译指令
 1. 克隆项目：
 ```bash
-   git clone https://github.com/youngyangyang04/kama-webserver.git
-   cd kama-webserver
+   git clone clone https://github.com/GOBEYOND666/Go_WebServer.git
+   cd Go_WebServer
 ```
 
 2. 创建构建目录并编译：
